@@ -1,8 +1,6 @@
 To run the website, use the following steps:
-
-1.) Navigate inside the client folder
-
-2.) Run the "npm start" command
+1. Navigate inside the client folder
+2. Run the "npm start" command
 
 
 If major API changes are made, you will need to restart the process.
